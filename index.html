@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faixvey - Professional Cosplayer & Talent</title>
+    <!-- Font Awesome untuk Ikon Media Sosial -->
+     <link rel="icon" type="image/png" href="image/ChatGPT Image 30 Mei 2026, 20.33.13.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Preloader / Loading Screen -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">Faixvey.</div>
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navigasi (Tetap Full Width) -->
+    <nav>
+        <a href="#home" class="logo">Faixvey.</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#portfolio">Portofolio</a></li>
+            <!-- Menu yang Ada Cabangnya (Dropdown) -->
+            <li class="dropdown">
+                <a href="#" class="dropdown-toggle" id="careerBtn">
+                    Career <i class="fas fa-chevron-down" style="font-size: 0.8rem; margin-left: 5px;"></i>
+                </a>
+                <!-- Ini adalah Cabang Menunya -->
+                <ul class="dropdown-menu" id="careerMenu">
+                    <li><a href="history.html">My Journey</a></li>
+                    <li><a href="collaboration.html">Collaboration</a></li>
+                </ul>
+            </li>
+            <li><a href="#live-chat">Live Chat</a></li>
+            <li><a href="#services">Layanan & Harga</a></li>
+            <li><a href="#faq">Faq</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- KONTEN UTAMA (Hanya bagian ini yang bergeser memberikan ruang untuk sidebar) -->
+    <main class="main-content">
+
+        <!-- Bagian Kiri: Semua Halaman/Section -->
+        <div class="content-area">
+
+            <!-- Hero Section -->
+            <section id="home" class="hero">
+                <div class="hero-text">
+                    <h1>Hi, Aku Faixvey. 
+                        Aku <span class="typing-text"></span><br class="input-cursor"></h1>
+                    <p>Membawa karakter favoritmu ke dunia nyata dengan detail kostum terbaik, ekspresi yang menjiwai,
+                        dan profesionalitas tinggi. Siap untuk meramaikan event atau mempromosikan brand kamu!</p>
+                    <a href="#services" class="btn">Sewa Jasa Saya</a>
+                </div>
+                <!-- Wadah Frame Animasi Ukuran Sedang (Menggantikan hero-img biasa) -->
+                <div class="hero-sidebar-frame">
+                    <div class="frame-box">
+                        <div class="animated-border"></div>
+                        <div class="frame-inner">
+                            <!-- Menggunakan gambar faixvey3_2.jpg yang di-persedang -->
+                            <img src="image/faixvey3.jpg" alt="Faixvey Profile Frame">
+                        </div>
+                    </div>
+                    <div class="frame-info">
+                        <h3>Featured Look</h3>
+                        <span class="status-badge">Available for Event</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Portofolio / Galeri -->
+            <section id="portfolio">
+                <h2 class="section-title">Hasil <span>Karya</span></h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="image/faixvey.jpg" alt="Cosplay 1">
+                        <div class="overlay">
+                            <h3>Red & Black Themed</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/faixvey1.jpg" alt="Cosplay 2">
+                        <div class="overlay">
+                            <h3>Purple Fantasy</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/faixvey2.jpg" alt="Cosplay 3">
+                        <div class="overlay">
+                            <h3>PUBG Mobile Event</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/faixvey 4.jpg" alt="Cosplay 4">
+                        <div class="overlay">
+                            <h3>Pink Fox Girl</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Fake Live Chat Stream -->
+            <section id="live-chat" class="live-chat-section">
+                <div class="chat-section-header">
+                    <span class="live-badge"><span class="pulse-dot"></span> LIVE CHAT FEED</span>
+                    <h2>Interaksi <span>Komunitas</span></h2>
+                    <p>Apa yang sirkel dan penggemar katakan tentang project dan kehadiran Faixvey di berbagai platform.
+                    </p>
+                </div>
+
+                <div class="stream-chat-window">
+                    <!-- Trik Loop Seamless: Isi chat diduplikasi di dalam satu container ticker -->
+                    <div class="chat-ticker">
+
+                        <!-- KELOMPOK 1 -->
+                        <div class="chat-bubble">
+                            <span class="chat-user user-pink">[Fan] @wibubukanwibi</span>
+                            <p class="chat-msg">Kak, spill kostum untuk Comifuro besok dong! 🔥</p>
+                        </div>
+                        <div class="chat-bubble">
+                            <span class="chat-user user-blue">[Sub] @raka_retro</span>
+                            <p class="chat-msg">Cosplay March 7th HSR kemaren rapi banget gilaaa, suka detailnya!</p>
+                        </div>
+                        <div class="chat-bubble">
+                            <span class="chat-user user-purple">[KOL] @cosplay_circle</span>
+                            <p class="chat-msg">Ditunggu kolaborasi photoshoot project terbarunya ya Vy! 🙌</p>
+                        </div>
+                        <div class="chat-bubble">
+                            <span class="chat-user user-green">[Gifter] @andika_zen</span>
+                            <p class="chat-msg">Photobook yang dari Comic Fiesta Malaysia udah mendarat aman kak, keren
+                                pol!</p>
+                        </div>
+                        <div class="chat-bubble">
+                            <span class="chat-user user-pink">[Fan] @clara_chan</span>
+                            <p class="chat-msg">POV TikTok-nya relate banget wkwkwk, dapet banget karakternya.</p>
+                        </div>
+
+                        <!-- KELOMPOK 2 (Duplikasi Tepat untuk Efek Loop Tanpa Putus) -->
+                        <div class="chat-bubble" aria-hidden="true">
+                            <span class="chat-user user-pink">[Fan] @wibubukanwibi</span>
+                            <p class="chat-msg">Kak, spill kostum untuk Comifuro besok dong! 🔥</p>
+                        </div>
+                        <div class="chat-bubble" aria-hidden="true">
+                            <span class="chat-user user-blue">[Sub] @raka_retro</span>
+                            <p class="chat-msg">Cosplay March 7th HSR kemaren rapi banget gilaaa, suka detailnya!</p>
+                        </div>
+                        <div class="chat-bubble" aria-hidden="true">
+                            <span class="chat-user user-purple">[KOL] @cosplay_circle</span>
+                            <p class="chat-msg">Ditunggu kolaborasi photoshoot project terbarunya ya Vy! 🙌</p>
+                        </div>
+                        <div class="chat-bubble" aria-hidden="true">
+                            <span class="chat-user user-green">[Gifter] @andika_zen</span>
+                            <p class="chat-msg">Photobook yang dari Comic Fiesta Malaysia udah mendarat aman kak, keren
+                                pol!</p>
+                        </div>
+                        <div class="chat-bubble" aria-hidden="true">
+                            <span class="chat-user user-pink">[Fan] @clara_chan</span>
+                            <p class="chat-msg">POV TikTok-nya relate banget wkwkwk, dapet banget karakternya.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Harga & Jasa -->
+            <section id="services">
+                <h2 class="section-title">Layanan & <span>Harga</span></h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Endorsement</h3>
+                        <div class="price">Rp 500K<span>/post</span></div>
+                        <ul>
+                            <li>1x Post Instagram/TikTok</li>
+                            <li>Foto/Video produk</li>
+                            <li>Editing standar</li>
+                        </ul>
+                        <a href="mailto:emailmu@domain.com" class="btn btn-full">Pesan Sekarang</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="badge">Paling Populer</div>
+                        <h3>Guest Star Event</h3>
+                        <div class="price">Rp 1.5M<span>/hari</span></div>
+                        <ul>
+                            <li>Hadir di event offline (6 Jam)</li>
+                            <li>Meet & Greet & Sesi foto</li>
+                            <li>Promosi di Medsos</li>
+                        </ul>
+                        <a href="mailto:emailmu@domain.com" class="btn btn-full">Pesan Sekarang</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Photoshoot Model</h3>
+                        <div class="price">Rp 800K<span>/sesi</span></div>
+                        <ul>
+                            <li>1 Sesi foto (Max 3 Jam)</li>
+                            <li>Bisa request tema*</li>
+                            <li>Komersial & Foto eksklusif</li>
+                        </ul>
+                        <a href="mailto:emailmu@domain.com" class="btn btn-full">Pesan Sekarang</a>
+                    </div>
+                </div>
+            </section>
+
+    </main>
+
+    <!-- Section FAQ (Frequently Asked Questions) -->
+    <section id="faq" class="faq-section">
+        <div class="faq-container">
+
+            <!-- Header FAQ -->
+            <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+                <span class="sub-title"
+                    style="color: var(--accent-color); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 600;">Got
+                    Questions?</span>
+                <h2 style="font-size: 2.5rem; font-weight: 700; color: #ffffff; margin-top: 0.5rem;">Frequently Asked
+                    <span
+                        style="color: var(--accent-color); background: linear-gradient(to right, #ec4899, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Questions</span>
+                </h2>
+                <p style="color: #64748b; margin-top: 0.5rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Beberapa pertanyaan umum seputar regulasi event, kebijakan akomodasi, dan batas waktu pembuatan
+                    konten.</p>
+            </div>
+
+            <!-- Daftar Akordeon FAQ -->
+            <div class="faq-grid">
+
+                <!-- Pertanyaan 1 -->
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Apakah rate card yang tertera sudah termasuk biaya akomodasi luar kota?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Belum termasuk. Semua harga promosi atau kedatangan event yang tertera murni merupakan jasa
+                            talent. Untuk agenda di luar wilayah Jabodetabek, pihak klien wajib menanggung biaya
+                            transportasi logistik (tiket pesawat/kereta pp) serta akomodasi penginapan (minimal hotel
+                            bintang 3).</p>
+                    </div>
+                </details>
+
+                <!-- Pertanyaan 2 -->
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Bagaimana regulasi mengenai penyediaan kostum untuk photoshoot?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Terdapat dua skema kerja sama. Pertama, jika brand/klien menyediakan kostum khusus (official
+                            IP game), kostum wajib dikirimkan ke alamat kami maksimal H-7 sebelum jadwal photoshoot
+                            berjalan. Kedua, jika menggunakan kostum dari koleksi pribadi saya, silakan konfirmasi
+                            ketersediaan karakternya saat berdiskusi via email.</p>
+                    </div>
+                </details>
+
+                <!-- Pertanyaan 3 -->
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Berapa lama batas waktu (Turnaround Time) pengerjaan konten endorsement?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Estimasi waktu pengerjaan konten standar berkisar antara 7 hingga 14 hari kerja terhitung
+                            setelah kostum/produk fisik diterima. Waktu ini mencakup sesi photoshoot/videoshoot
+                            profesional, proses retouching/editing visual, hingga tahap final sebelum dipublikasikan.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- Pertanyaan 4 -->
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Apakah Faixvey terbuka untuk kontrak jangka panjang sebagai Brand Ambassador?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Ya, tentu saja! Saya sangat terbuka untuk mendiskusikan peluang kolaborasi eksklusif jangka
+                            panjang sebagai Brand Ambassador untuk game publisher, brand peripheral gaming, platform
+                            streaming, maupun clothing line sub-kultur. Silakan kirimkan proposal kerja sama resmi (PDF)
+                            kamu langsung melalui form kontak.</p>
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Kontak Email -->
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Hubungi <span>Saya</span></h2>
+        <div class="contact-container">
+            <form class="contact-form" id="emailForm">
+                <div class="form-group">
+                    <label for="name">Nama / Instansi</label>
+                    <input type="text" id="name" placeholder="Masukkan nama Anda atau nama brand" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-email">Email Anda</label>
+                    <input type="email" id="user-email" placeholder="contoh@domain.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Keperluan Jasa</label>
+                    <select id="subject">
+                        <option value="Endorsement / Promote">Endorsement / Promote</option>
+                        <option value="Guest Star Event">Guest Star Event</option>
+                        <option value="Photoshoot Model">Photoshoot Model</option>
+                        <option value="Kerja Sama Lainnya">Kerja Sama Lainnya</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan / Detail Project</label>
+                    <textarea id="message" rows="5"
+                        placeholder="Tuliskan detail event, tanggal, budget, atau produk yang ingin dipromosikan..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn btn-full">Kirim Email Sekarang</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Premium -->
+    <footer>
+        <div class="footer-container">
+            <!-- Kolom Kiri: Brand & Deskripsi Singkat -->
+            <div class="footer-brand">
+                <a href="#" class="logo">Faixvey.</a>
+                <p>Membawa karakter favoritmu menjadi kenyataan dengan dedikasi tinggi. Hubungi saya untuk kolaborasi
+                    event, model photoshoot, dan endorsement produk.</p>
+            </div>
+
+            <!-- Kolom Kanan: Ikon Media Sosial -->
+            <div class="footer-socials">
+                <h3>Follow My Journey</h3>
+                <div class="social-icons">
+                    <!-- Ganti tanda # dengan link akun media sosial aslimu -->
+                    <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Baris Hak Cipta -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Faixvey Cosplay. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
